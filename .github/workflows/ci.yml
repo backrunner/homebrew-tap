@@ -1,0 +1,30 @@
+name: CI
+
+on:
+  push:
+    branches:
+      - main
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  style:
+    runs-on: macos-15
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Check Ruby syntax
+        run: |
+          for file in Formula/*.rb Casks/*.rb; do
+            [ -e "$file" ] || continue
+            ruby -c "$file"
+          done
+
+      - name: Lint tap with brew style
+        run: |
+          TAP_DIR="$(brew --repository)/Library/Taps/backrunner/homebrew-tap"
+          mkdir -p "$(dirname "$TAP_DIR")"
+          ln -sfn "$GITHUB_WORKSPACE" "$TAP_DIR"
+          HOMEBREW_NO_AUTO_UPDATE=1 brew style "$TAP_DIR"/Formula/*.rb "$TAP_DIR"/Casks/*.rb
