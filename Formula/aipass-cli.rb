@@ -3,20 +3,20 @@
 class AipassCli < Formula
   desc "Local-first encrypted AI provider credential manager CLI"
   homepage "https://github.com/backrunner/aipass"
-  version "0.2.1"
+  version "0.2.2"
   license "Apache-2.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/backrunner/aipass/releases/download/v0.2.1/aipass-cli-macos.tar.gz"
-      sha256 "f680854993e61d94c9ddf6cce25e456e58b5de859e240b9b25934c1ab93878c2"
+      url "https://github.com/backrunner/aipass/releases/download/v0.2.2/aipass-cli-macos.tar.gz"
+      sha256 "b3f2603b30cf3db025473ba4d7905daaad07ac77809a0607e37877f6f271ab68"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/backrunner/aipass/releases/download/v0.2.1/aipass-cli-linux.tar.gz"
-      sha256 "215cc362e84789375e774add69ff6fa74c7ff7b24783482f87d864f730c7bd9c"
+      url "https://github.com/backrunner/aipass/releases/download/v0.2.2/aipass-cli-linux.tar.gz"
+      sha256 "8c62a3d19df66920551737c9d18377266051628568ec0d06531822305e6ec326"
     end
   end
 

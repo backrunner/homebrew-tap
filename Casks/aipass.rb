@@ -1,6 +1,6 @@
 cask "aipass" do
-  version "0.2.1"
-  sha256 "ecdfbbaa4ccd1bfc3eb6da774d6aa3daae4be7d2a1e20be882e7964528c2b81d"
+  version "0.2.2"
+  sha256 "74e7a25a75c776efe14dd1d66844526f6d438a784d7565203c9580f4d2f29a7b"
 
   url "https://github.com/backrunner/aipass/releases/download/v#{version}/AIPass-macOS-#{version}.dmg"
   name "AIPass"
