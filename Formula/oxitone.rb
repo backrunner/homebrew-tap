@@ -4,7 +4,7 @@
 class Oxitone < Formula
   desc "TypeScript music authoring SDK, CLI, and realtime Rust DAW engine"
   homepage "https://oxitone.alkinum.com"
-  version "0.1.1"
+  version "0.1.2"
   license "MPL-2.0"
 
   depends_on :macos
@@ -12,13 +12,13 @@ class Oxitone < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/backrunner/oxitone/releases/download/v0.1.1/oxitone-v0.1.1-darwin-arm64.tar.gz"
-      sha256 "2504ff065edec3dc17794b00c8bae5a6360491dad67b507b734578287c0f3dad"
+      url "https://github.com/backrunner/oxitone/releases/download/v0.1.2/oxitone-v0.1.2-darwin-arm64.tar.gz"
+      sha256 "c2678cfb6599ab748395c10085d7b437518fdc961023185eb103d11b3a3630d7"
     end
 
     on_intel do
-      url "https://github.com/backrunner/oxitone/releases/download/v0.1.1/oxitone-v0.1.1-darwin-x64.tar.gz"
-      sha256 "b7304c40e27fab07ba4eb905730735fc8ff6668b0a0b4aef0d1bec14f042ab35"
+      url "https://github.com/backrunner/oxitone/releases/download/v0.1.2/oxitone-v0.1.2-darwin-x64.tar.gz"
+      sha256 "a62807e2c8db79b7b6682b37f37d739da7c13c72ac57360df7519e7a2f8af81e"
     end
   end
 
@@ -30,7 +30,7 @@ class Oxitone < Formula
       {
         "formatVersion": 1,
         "channel": "homebrew",
-        "version": "0.1.1",
+        "version": "0.1.2",
         "arch": "#{arch}"
       }
     JSON
