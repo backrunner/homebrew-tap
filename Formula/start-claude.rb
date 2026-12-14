@@ -3,8 +3,8 @@
 class StartClaude < Formula
   desc "Manage and start Claude Code with profiles, load balancing, and transformers"
   homepage "https://github.com/backrunner/start-claude"
-  url "https://registry.npmjs.org/start-claude/-/start-claude-0.10.1.tgz"
-  sha256 "a52ccc21862178613c82a0bc4acf97a0ec6d0de2fd8f2794601f91e2d0f7cf1e"
+  url "https://registry.npmjs.org/start-claude/-/start-claude-0.10.2.tgz"
+  sha256 "bc96b5ea81dd253dfa3e75e6a533bf0e53e4e931e07b0b7be54851eaf4aca3e4"
   license "MIT"
 
   depends_on "node"
