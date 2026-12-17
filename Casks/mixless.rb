@@ -1,6 +1,6 @@
 cask "mixless" do
-  version "0.1.0"
-  sha256 "fcd373ba9aab74a9777ccd061ab5f828842de01aa3cb4adea0b5bfe11201e0e4"
+  version "0.2.0"
+  sha256 "8842e198217db2c0e5cd19963fcf36d89145b035bd4b1f3eaec8fa9aaea115ea"
 
   url "https://github.com/backrunner/mixless/releases/download/v#{version}/Mixless-macOS-#{version}.dmg"
   name "Mixless"
