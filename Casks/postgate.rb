@@ -1,9 +1,9 @@
 cask "postgate" do
   arch arm: "aarch64", intel: "x64"
 
-  version "0.2.0"
-  sha256 arm:   "33c18d7e6df371bfeddd358bee471e64f411749df1e10706b3f84883e45ce4b7",
-         intel: "7a2c079b8199dfcc88202cdd06527b80738c83f724086c202b1434d9d3457120"
+  version "0.2.1"
+  sha256 arm:   "239ddfd98fdb8678f0478346d721f21a7d6b8fc5a3f73286527ba70b2033158d",
+         intel: "96f5a1295aa62b6c5efc4b14f40f57531aebcc92d60d296de89870185b9c5cc8"
 
   url "https://github.com/backrunner/postgate/releases/download/v#{version}/PostGate_#{version}_#{arch}.dmg"
   name "PostGate"
