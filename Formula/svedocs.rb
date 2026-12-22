@@ -3,8 +3,8 @@
 class Svedocs < Formula
   desc "CLI for the svedocs SvelteKit documentation framework"
   homepage "https://github.com/backrunner/svedocs"
-  url "https://registry.npmjs.org/svedocs-cli/-/svedocs-cli-0.5.0.tgz"
-  sha256 "3a7162ba46d57645593ab3dafd1adb02ac1c56f30f9b808649c3a25525a0a43d"
+  url "https://registry.npmjs.org/svedocs-cli/-/svedocs-cli-0.6.0.tgz"
+  sha256 "25ccbf1a707524125ffbe26e0edc6ebda768ae507d9793986c9ccaa13c68706d"
   license "MIT"
 
   depends_on "node"
