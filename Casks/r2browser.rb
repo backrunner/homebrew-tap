@@ -1,18 +1,18 @@
 cask "r2browser" do
   arch arm: "aarch64", intel: "x86_64"
 
-  version "0.1.1-beta.4"
-  sha256 arm:   "4f95cc08297fae6b4cdcfab1b4f745e0ac2cc9b42c33a990a39d8405bdbb6b3a",
-         intel: "d77bd05c447694d8f1a9a195b0cfd1837fabfba5fa01e32aede22e6da67910e0"
+  version "0.2.0"
+  sha256 arm:   "37c98770a4f89e4b929dfaef68d59fdbc374e7b5a34b23e93e532014632e93e3",
+         intel: "ccf31986c0671684c90737a483a40abcf6242dae59e9fb51ffa9cc1b3d35998b"
 
   url "https://github.com/backrunner/r2browser/releases/download/v#{version}/R2-Browser_#{version}_#{arch}-apple-darwin.dmg"
   name "R2 Browser"
   desc "Storage bucket browser for Cloudflare R2 and S3-compatible object storage"
-  homepage "https://github.com/backrunner/r2browser"
+  homepage "https://r2browser.pwp.sh/"
 
   livecheck do
     url :url
-    regex(/^v?(\d+(?:\.\d+)+(?:-[0-9A-Za-z.-]+)?)$/i)
+    regex(/^v?(\d+(?:\.\d+)+(?:-beta\.\d+)?)$/i)
     strategy :github_releases
   end
 
