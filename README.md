@@ -40,6 +40,7 @@ brew install backrunner/tap/<formula>
 | `aipass` | Local-first encrypted credential manager for AI providers | [backrunner/aipass](https://github.com/backrunner/aipass) |
 | `localstack` | Focused macOS control surface for local web development | [backrunner/localstack](https://github.com/backrunner/localstack) |
 | `mixless` | Native macOS DJ workspace with dual decks, AutoMix, and local AI stems | [backrunner/mixless](https://github.com/backrunner/mixless) |
+| `patter` | Live bilingual captions and local translation for text, screens and webpages | [backrunner/patter](https://github.com/backrunner/patter) |
 | `postgate` | Desktop MITM proxy for local frontend development and request debugging *(pre-release)* | [backrunner/postgate](https://github.com/backrunner/postgate) |
 | `r2browser` | Storage bucket browser for Cloudflare R2 and S3-compatible object storage *(pre-release)* | [backrunner/r2browser](https://github.com/backrunner/r2browser) |
 | `removent` | Remote desktop for macOS with mobile controllers over LAN or self-hosted relay | [backrunner/removent](https://github.com/backrunner/removent) |
