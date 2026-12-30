@@ -3,30 +3,30 @@
 class RemoventRelay < Formula
   desc "Self-hosted relay server for Removent remote desktop"
   homepage "https://github.com/backrunner/removent"
-  version "0.2.3"
+  version "0.2.6"
   license "Apache-2.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/backrunner/removent/releases/download/v0.2.3/removent-relay-v0.2.3-macos-universal.tar.gz"
-      sha256 "ee8fc5f9d1bc5f70b583adb36ddaf39c4e6659c0821eb7a3e2057d9ac46735db"
+      url "https://github.com/backrunner/removent/releases/download/v0.2.6/removent-relay-v0.2.6-macos-universal.tar.gz"
+      sha256 "24d4354f25020aac7857a8afb3a7054b16229596c33f91dae852e95374ab7a17"
     end
 
     on_intel do
-      url "https://github.com/backrunner/removent/releases/download/v0.2.3/removent-relay-v0.2.3-macos-universal.tar.gz"
-      sha256 "ee8fc5f9d1bc5f70b583adb36ddaf39c4e6659c0821eb7a3e2057d9ac46735db"
+      url "https://github.com/backrunner/removent/releases/download/v0.2.6/removent-relay-v0.2.6-macos-universal.tar.gz"
+      sha256 "24d4354f25020aac7857a8afb3a7054b16229596c33f91dae852e95374ab7a17"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/backrunner/removent/releases/download/v0.2.3/removent-relay-v0.2.3-linux-aarch64.tar.gz"
-      sha256 "3727bced85765221605769acd6bd9f5f0c2b1cfed8f5a2d5f5de09251bb28fdd"
+      url "https://github.com/backrunner/removent/releases/download/v0.2.6/removent-relay-v0.2.6-linux-aarch64.tar.gz"
+      sha256 "ded8953d9217cc61c9e07b78f9eb71e89575baf60c86d7dea202b8d635985f1a"
     end
 
     on_intel do
-      url "https://github.com/backrunner/removent/releases/download/v0.2.3/removent-relay-v0.2.3-linux-x86_64.tar.gz"
-      sha256 "f13f5dac1f233a449bebdbc58a0f49e7aa8240f3432d55518db1aac0ebbafaad"
+      url "https://github.com/backrunner/removent/releases/download/v0.2.6/removent-relay-v0.2.6-linux-x86_64.tar.gz"
+      sha256 "8e3ebeb1b645c8d5a75bb61695beeb2ff0bbd44c7b8515446d0c53cc6a63780c"
     end
   end
 
