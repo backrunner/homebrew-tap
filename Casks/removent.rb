@@ -1,8 +1,8 @@
 cask "removent" do
-  version "0.2.9"
-  sha256 "3018535f0ed6b38765ac4046292eae590e3e137df2124f7786597b47106531a0"
+  version "0.2.10"
+  sha256 "af53ed7b140be2b9a77045aecc797ca2bbb199c539e928dd866ea0471bafccec"
 
-  url "https://github.com/backrunner/removent/releases/download/v0.2.9/Removent-#{version}-macos-arm64.dmg"
+  url "https://github.com/backrunner/removent/releases/download/desktop-v0.2.10/Removent-#{version}-macos-arm64.dmg"
   name "Removent"
   desc "Remote desktop host with mobile controllers over LAN or self-hosted relay"
   homepage "https://github.com/backrunner/removent"
